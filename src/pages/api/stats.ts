@@ -20,7 +20,7 @@ const scopedPackages = [
 ]
 
 const ghAccounts: { readonly [username: string]: number } = {
-  zero4835: 1,
+  Natsusaka0505: 1,
 };
 
 const ghAuthUsername = process.env["GITHUB_USERNAME"] || "";
@@ -55,7 +55,7 @@ async function getNumOfDownload() {
 async function getNumOfCommits() {
   try {
     // const baseUrl = `https://api.github.com/repos/facebook/react-native/commits`;
-    const baseUrl = `https://api.github.com/repos/zero4835/Software-Agency-Website/commits`;
+    const baseUrl = `https://api.github.com/repos/Natsusaka0505/Software-Agency-Website/commits`;
     let num = 0;
     await Promise.all(
       Object.keys(ghAccounts).map(async (username) => {

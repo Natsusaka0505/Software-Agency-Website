@@ -13,7 +13,7 @@ const Works = () => (
             <WorkLeft progress={progress}>
               <div>We Build </div>
               <div className='text-4xl md:text-5xl font-semibold tracking-tight '>
-                <WorkLink href="https://github.com/zero4835/Software-Agency-Website">Shinto</WorkLink>&apos;s app
+                <WorkLink href="https://github.com/Natsusaka0505/Software-Agency-Website">Shinto</WorkLink>&apos;s app
               </div>
             </WorkLeft>
             <WorkRight progress={progress}>

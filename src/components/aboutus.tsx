@@ -19,37 +19,37 @@ const AboutUs: React.FC = () => {
             id="Gary"
             name="Gary"
             socialId="@Gary"
-            link="https://github.com/zero4835"
+            link="https://github.com/Natsusaka0505"
           ></Member>
           <Member
             id="Gary"
             name="Gary"
             socialId="@Gary"
-            link="https://github.com/zero4835"
+            link="https://github.com/Natsusaka0505"
           ></Member>
           <Member
             id="Gary"
             name="Gary"
             socialId="@Gary"
-            link="https://github.com/zero4835"
+            link="https://github.com/Natsusaka0505"
           ></Member>
           <Member
             id="Gary"
             name="Gary"
             socialId="@Gary"
-            link="https://github.com/zero4835"
+            link="https://github.com/Natsusaka0505"
           ></Member>
           <Member
             id="Gary"
             name="Gary"
             socialId="@Gary"
-            link="https://github.com/zero4835"
+            link="https://github.com/Natsusaka0505"
           ></Member>
           <Member
             id="Gary"
             name="Gary"
             socialId="@Gary"
-            link="https://github.com/zero4835"
+            link="https://github.com/Natsusaka0505"
           ></Member>
         </div>
       </div>
